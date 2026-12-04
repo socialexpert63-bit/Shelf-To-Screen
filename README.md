@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/35869023/README.md)
 # Nutrili Shelf-to-Screen: working prototype (PHP + SQLite)
 
 ## Put it online from GitHub (no local setup)
